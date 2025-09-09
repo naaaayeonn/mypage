@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: 'Noto Serif KR', serif;
+    background-color: #fefefe;
+    color: #111;
+  }
+  
+  .container {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 0 20px;
+  }
+  
+  h1 {
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: bold;
+  }
+  
+  .entry {
+    display: block;
+    background-color: #fff;
+    padding: 30px 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    font-size: 1.3em;
+    text-decoration: none;
+    color: #111;
+    border: 1px solid #ddd;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  }
+  
+  body h1 a {
+  text-decoration: none; 
+  color: inherit;         
+  }       
+  
